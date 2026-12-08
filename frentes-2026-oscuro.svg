@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="608" height="292" viewBox="0 0 608 292" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="594" height="292" viewBox="0 0 594 292" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
 <text x="34" y="20" font-size="14" font-weight="600" fill="#E6EDF3">En qué trabajé, mes a mes (2026)</text>
 <rect x="34" y="33" width="10" height="10" rx="2" fill="#5B93CF"/>
 <text x="50" y="42" font-size="12" fill="#8B949E">Análisis político y de medios</text>
@@ -6,31 +6,34 @@
 <text x="350" y="42" font-size="12" fill="#8B949E">Sistemas, procesos e innovación</text>
 <rect x="34" y="52" width="10" height="10" rx="2" fill="#A379CE"/>
 <text x="50" y="61" font-size="12" fill="#8B949E">Infraestructura deportiva</text>
-<rect x="34" y="95.6829268292683" width="70" height="116.3" fill="#5B93CF"/>
-<path d="M34 93.6829268292683 L34 91.63414634146342 Q34 87.63414634146342 38 87.63414634146342 L100 87.63414634146342 Q104 87.63414634146342 104 91.63414634146342 L104 93.6829268292683 Z" fill="#C97F42"/>
-<text x="69.0" y="78.63414634146342" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">314</text>
-<text x="69.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Jun</text>
-<rect x="128" y="141.96341463414632" width="70" height="70.0" fill="#5B93CF"/>
-<path d="M128 139.96341463414635 L128 86.0 Q128 82.0 132 82.0 L194 82.0 Q198 82.0 198 86.0 L198 139.96341463414635 Z" fill="#C97F42"/>
-<text x="163.0" y="73.0" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">328</text>
-<text x="163.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Jul</text>
-<rect x="222" y="208.76829268292684" width="70" height="3.2" fill="#5B93CF"/>
-<path d="M222 206.76829268292684 L222 138.71951219512195 Q222 134.71951219512195 226 134.71951219512195 L288 134.71951219512195 Q292 134.71951219512195 292 138.71951219512195 L292 206.76829268292684 Z" fill="#C97F42"/>
-<text x="257.0" y="125.71951219512195" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">197</text>
-<text x="257.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Ago</text>
-<rect x="316" y="211.58536585365854" width="70" height="2.0" fill="#5B93CF"/>
-<rect x="316" y="190.2560975609756" width="70" height="19.3" fill="#C97F42"/>
-<path d="M316 188.2560975609756 L316 119.8048780487805 Q316 115.8048780487805 320 115.8048780487805 L382 115.8048780487805 Q386 115.8048780487805 386 119.8048780487805 L386 188.2560975609756 Z" fill="#A379CE"/>
-<text x="351.0" y="106.8048780487805" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">244</text>
-<text x="351.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Sep</text>
-<rect x="410" y="156.0487804878049" width="70" height="56.0" fill="#C97F42"/>
-<path d="M410 154.0487804878049 L410 148.78048780487805 Q410 144.78048780487805 414 144.78048780487805 L476 144.78048780487805 Q480 144.78048780487805 480 148.78048780487805 L480 154.0487804878049 Z" fill="#A379CE"/>
-<text x="445.0" y="135.78048780487805" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">172</text>
-<text x="445.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Oct</text>
-<rect x="504" y="197.09756097560975" width="70" height="14.9" fill="#C97F42"/>
-<path d="M504 198.6951219512195 L504 198.6951219512195 Q504 196.6951219512195 506 196.6951219512195 L572 196.6951219512195 Q574 196.6951219512195 574 198.6951219512195 L574 198.6951219512195 Z" fill="#A379CE"/>
-<text x="539.0" y="187.6951219512195" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">43</text>
-<text x="539.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Nov</text>
-<line x1="34" y1="214.5" x2="574" y2="214.5" stroke="#8B949E" stroke-width="1" opacity="0.35"/>
-<text x="34" y="260" font-size="12" fill="#8B949E">1298 commits en 2026. * mes en curso.</text>
+<rect x="34" y="95.6829268292683" width="58" height="116.3" fill="#5B93CF"/>
+<path d="M34 93.6829268292683 L34 91.63414634146342 Q34 87.63414634146342 38 87.63414634146342 L88 87.63414634146342 Q92 87.63414634146342 92 91.63414634146342 L92 93.6829268292683 Z" fill="#C97F42"/>
+<text x="63.0" y="78.63414634146342" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">314</text>
+<text x="63.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Jun</text>
+<rect x="112" y="141.96341463414632" width="58" height="70.0" fill="#5B93CF"/>
+<path d="M112 139.96341463414635 L112 86.0 Q112 82.0 116 82.0 L166 82.0 Q170 82.0 170 86.0 L170 139.96341463414635 Z" fill="#C97F42"/>
+<text x="141.0" y="73.0" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">328</text>
+<text x="141.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Jul</text>
+<rect x="190" y="208.76829268292684" width="58" height="3.2" fill="#5B93CF"/>
+<path d="M190 206.76829268292684 L190 138.71951219512195 Q190 134.71951219512195 194 134.71951219512195 L244 134.71951219512195 Q248 134.71951219512195 248 138.71951219512195 L248 206.76829268292684 Z" fill="#C97F42"/>
+<text x="219.0" y="125.71951219512195" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">197</text>
+<text x="219.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Ago</text>
+<rect x="268" y="211.58536585365854" width="58" height="2.0" fill="#5B93CF"/>
+<rect x="268" y="190.2560975609756" width="58" height="19.3" fill="#C97F42"/>
+<path d="M268 188.2560975609756 L268 119.8048780487805 Q268 115.8048780487805 272 115.8048780487805 L322 115.8048780487805 Q326 115.8048780487805 326 119.8048780487805 L326 188.2560975609756 Z" fill="#A379CE"/>
+<text x="297.0" y="106.8048780487805" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">244</text>
+<text x="297.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Sep</text>
+<rect x="346" y="156.0487804878049" width="58" height="56.0" fill="#C97F42"/>
+<path d="M346 154.0487804878049 L346 148.78048780487805 Q346 144.78048780487805 350 144.78048780487805 L400 144.78048780487805 Q404 144.78048780487805 404 148.78048780487805 L404 154.0487804878049 Z" fill="#A379CE"/>
+<text x="375.0" y="135.78048780487805" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">172</text>
+<text x="375.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Oct</text>
+<rect x="424" y="197.09756097560975" width="58" height="14.9" fill="#C97F42"/>
+<path d="M424 198.6951219512195 L424 198.6951219512195 Q424 196.6951219512195 426 196.6951219512195 L480 196.6951219512195 Q482 196.6951219512195 482 198.6951219512195 L482 198.6951219512195 Z" fill="#A379CE"/>
+<text x="453.0" y="187.6951219512195" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">43</text>
+<text x="453.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Nov</text>
+<path d="M502 215.59756097560975 L502 215.59756097560975 Q502 213.59756097560975 504 213.59756097560975 L558 213.59756097560975 Q560 213.59756097560975 560 215.59756097560975 L560 215.59756097560975 Z" fill="#C97F42"/>
+<text x="531.0" y="204.59756097560975" font-size="14" font-weight="600" text-anchor="middle" fill="#E6EDF3">1</text>
+<text x="531.0" y="234" font-size="13" text-anchor="middle" fill="#8B949E">Dic *</text>
+<line x1="34" y1="214.5" x2="560" y2="214.5" stroke="#8B949E" stroke-width="1" opacity="0.35"/>
+<text x="34" y="260" font-size="12" fill="#8B949E">1299 commits en 2026. * mes en curso.</text>
 </svg>
